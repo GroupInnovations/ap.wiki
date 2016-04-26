@@ -17,4 +17,5 @@ Thymeleaf
 Bootstrap 3
 JQuery
 TinyMCE
+FuelUX
 ```
