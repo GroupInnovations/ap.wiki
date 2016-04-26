@@ -16,6 +16,7 @@ Thymeleaf
 ```
 Bootstrap 3
 JQuery
-TinyMCE
-FuelUX
+TinyMCE - Editor
+FuelUX - Components Library
+Pace - Shows progress bar at the top of the page while the page is still loading.
 ```
