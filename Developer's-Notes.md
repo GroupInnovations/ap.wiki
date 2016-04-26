@@ -13,3 +13,4 @@
 * [Line tabs ](http://bootsnipp.com/snippets/featured/bootstrap-line-tabs-by-keenthemes)
 * [Animated ICONS](http://bootsnipp.com/snippets/featured/glyphicon-animate-rotation-and-flip)
 * [Short entry in blog post](http://bootsnipp.com/snippets/featured/blog-post-list-with-photo)
+* [Block list of news, blogs etc](http://bootsnipp.com/snippets/featured/real-estate-media-listings)
