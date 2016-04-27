@@ -15,3 +15,4 @@
 * [Short entry in blog post](http://bootsnipp.com/snippets/featured/blog-post-list-with-photo)
 * [Block list of news, blogs etc](http://bootsnipp.com/snippets/featured/real-estate-media-listings)
 * [UI KIT](http://getuikit.com/)
+* [Recomendations on logging](http://kielczewski.eu/2014/12/few-recommendations-on-logging/)
