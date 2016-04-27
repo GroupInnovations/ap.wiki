@@ -16,3 +16,4 @@
 * [Block list of news, blogs etc](http://bootsnipp.com/snippets/featured/real-estate-media-listings)
 * [UI KIT](http://getuikit.com/)
 * [Recomendations on logging](http://kielczewski.eu/2014/12/few-recommendations-on-logging/)
+* [Eager Apps](https://eager.io/apps)
