@@ -18,3 +18,4 @@
 * [Recomendations on logging](http://kielczewski.eu/2014/12/few-recommendations-on-logging/)
 * [Eager Apps](https://eager.io/apps)
 * [Boostrap based form validators](http://formvalidation.io/)
+* [Spring security oauth2](https://github.com/royclarkson/spring-rest-service-oauth)
