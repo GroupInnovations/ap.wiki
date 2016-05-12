@@ -19,3 +19,4 @@
 * [Eager Apps](https://eager.io/apps)
 * [Boostrap based form validators](http://formvalidation.io/)
 * [Spring security oauth2](https://github.com/royclarkson/spring-rest-service-oauth)
+* [Login form inspiration](http://azmind.com/2015/06/04/25-login-forms-inspiration/)
